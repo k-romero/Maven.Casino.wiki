@@ -4,7 +4,7 @@ Welcome to Maven.Casino project by 6.0 Team J
 
 [[GoFish Rules]]
 
-[[GoFish Sudo COde]]
+[[GoFish Sudo Code]]
 
 [[BlackJack Rules]]
 
