@@ -2,10 +2,12 @@ Welcome to Maven.Casino project by 6.0 Team J
 
 [[Project Structure]]
 
-[[GoFish]]
+[[GoFish Rules]]
 
-[[BlackJack]]
+[[GoFish Sudo COde]]
 
-[[HighRoller]]
+[[BlackJack Rules]]
 
-[[Craps]]
+[[HighRoller Rules]]
+
+[[Craps Rules]]
